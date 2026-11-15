@@ -1,0 +1,26 @@
+body{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url("../images/Neon Cosmic Gaming Landscape.png");
+    background-size: cover;
+    background-attachment: fixed;
+}
+header{
+    text-align: center;
+    background-color: rgb(3, 3, 95);
+    padding: 8px;
+    color: black;
+    font-size: x-large;
+    font-weight: 900;
+}
+.logo{
+    height: 80px;
+    width: 80px;
+    border-radius: 70px;
+    padding: 30px;
+}
+.logoContainer{
+   display: flex;
+   color: rgb(90, 8, 156);
+   align-items: center;
+   font-weight: 900;
+   font-size: large;
+}
