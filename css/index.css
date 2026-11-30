@@ -174,3 +174,72 @@ nav{
 .dot:hover{
     background-color: white;
 }
+article img{
+    height: 130px;
+    width: 300px;
+    border-radius: 20px;
+}
+.eachArticle{
+    background-color: transparent;
+    border: solid 1px rgb(106, 69, 190);
+    height: 350px;
+    width: 60%;
+    border-radius: 50px;
+    color: white;
+    margin: 120px 10px;
+    padding: 30px; 
+}
+
+
+.title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.title img{
+    height: 50px;
+    width: 50px;
+    background-color: antiquewhite;
+}
+.title a{
+    color: #8b5cf6;
+}
+.title button{
+    background-color: #8b5cf6;
+    border-radius: 10px;
+}
+.titleIcon{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.popularGames{
+    display: flex;
+    justify-content: space-around;
+}
+.eachGame{
+    border: solid 1px rgb(106, 69, 190);
+    width: 300px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    padding-bottom: 40px;
+    margin-top: 10px;
+}
+
+
+.eachGame button{
+    padding: 5px;
+    width: 100px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(106, 69, 190);
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+
+
