@@ -5,7 +5,7 @@ body{
 }
 header{
     text-align: center;
-    background-color: rgb(3, 3, 95);
+    background-color: rgb(14, 14, 231);
     padding: 4px;
     margin: 0px;
     color: black;
@@ -22,7 +22,7 @@ header{
 }
 .logoContainer{
    display: flex;
-   color: rgb(90, 8, 156);
+   color: rgb(248, 248, 248);
    align-items: center;
    font-weight: 900;
    font-size: large;
@@ -184,10 +184,9 @@ article img{
     background-color: transparent;
     border: solid 1px rgb(106, 69, 190);
     height: 350px;
-    width: 60%;
+    width: 60em;
     border-radius: 50px;
     color: white;
-    margin: 120px 10px;
     padding: 30px; 
 }
 
@@ -240,6 +239,18 @@ article img{
     color: white;
     text-align: center;
     position: relative;
+    transition: background-color 0.7s ease;
+  
+}
+.eachGame button:hover{
+    background-color: rgb(90, 8, 156);
+    cursor: pointer;
+    color:  rgb(3, 3, 95);
+}
+.eachGame button:active{
+    background-color: rgb(73, 18, 117);
+    cursor: pointer;
+    color:  rgb(3, 3, 95);
 }
 li div{
     color: antiquewhite;
@@ -304,7 +315,17 @@ ol img{
     background-color: rgb(106, 69, 190);
     color: white;
     text-align: center;
-   
+    transition: background-color 0.7s ease;
+}
+.midAside button:hover{
+    background-color: rgb(90, 8, 156);
+    cursor: pointer;
+    color: rgb(3, 3, 95);
+}
+.midAside button:active{
+    background-color: rgb(73, 18, 117);
+    cursor: pointer;
+    color: rgb(3, 3, 95);
 }
 .midAside input{
     background-color: transparent;
@@ -351,6 +372,12 @@ bottomAside button{
     background-color: rgb(255, 255, 0);
     color: black;
     text-align: center;
+    transition: background-color 0.7s ease;
+}
+bottomAside button:hover{
+    background-color: rgb(73, 18, 117);
+    cursor: pointer;
+    color: rgb(3, 3, 95);
 }
 .about{
     display: flex;
@@ -360,5 +387,58 @@ bottomAside button{
     position: relative;
     right: 25%;
 }
-
-
+article{
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    gap: 20px;
+    position: relative;
+    top: 150px;
+    
+}
+aside{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    position: relative;
+    top: 150px;
+    
+}
+main{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 250px;
+}
+footer{
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    background-color: grey;
+}
+.leftFooter{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    img{
+        height: 50px;
+        width: 50px;
+        background-color: white;
+        border-radius: 25px;
+    }
+    position: relative;
+    right: 100px;
+}
+.midFooter{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.rightFooter{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
