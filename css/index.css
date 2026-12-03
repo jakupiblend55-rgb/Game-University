@@ -442,3 +442,110 @@ footer{
     align-items: center;
     gap: 30px;
 }
+
+/* LOGIN CONTAINER */
+.login-container {
+    width: 350px;
+    padding: 35px;
+    background: rgba(15, 15, 25, 0.92);
+    border: 1px solid rgba(150, 120, 220, 0.5);
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    color: #eeeeee;
+    text-align: center;
+    margin: 100px auto;
+}
+
+/* HEADINGS */
+.login-container h1 {
+    color: #b9a0ff;
+    letter-spacing: 2px;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.login-container h2 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.login-container p {
+    color: #bdbdc9;
+    font-size: 14px;
+}
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+.login-container form > label {
+    color: #d5c9f5;
+    font-size: 14px;
+    font-weight: bold;
+}
+.login-container input[type="email"],
+.login-container input[type="password"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(160, 140, 200, 0.4);
+    border-radius: 7px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+.login-container input::placeholder {
+    color: #999;
+}
+.login-container input[type="email"]:focus,
+.login-container input[type="password"]:focus {
+    border-color: #b9a0ff;
+    box-shadow: 0 0 8px rgba(185, 160, 255, 0.4);
+}
+.login-container .remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.login-container .remember input {
+    accent-color: #8060c0;
+}
+.login-container .remember label {
+    color: #ccc;
+    font-size: 13px;
+}
+.login-container button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    background: #55418a;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.login-container button:hover {
+    background: #7055ad;
+    box-shadow: 0 0 15px rgba(140, 110, 220, 0.5);
+}
+.login-container a {
+    color: #b9a0ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.login-container a:hover {
+    text-decoration: underline;
+}
+.loginPage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}

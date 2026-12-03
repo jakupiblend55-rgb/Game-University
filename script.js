@@ -36,3 +36,18 @@ dots.forEach(dot => {
     });
 });
 
+
+
+
+const passInput = document.getElementById("passInput");
+const toggleEye = document.getElementById("toggleEye");
+
+toggleEye.onclick = function () {
+  if (passInput.type === "password") {
+    passInput.type = "text";
+    toggleEye.className = "fa-solid fa-eye";
+  } else {
+    passInput.type = "password";
+    toggleEye.className = "fa-solid fa-eye-slash";
+  }
+};
