@@ -35,7 +35,3 @@ dots.forEach(dot => {
         showSlide(currentIndex);
     });
 });
-
-
-
-
