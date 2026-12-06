@@ -645,3 +645,109 @@ footer{
 .register-container a:hover {
     text-decoration: underline;
 }
+.popular-games {
+    width: 94%;
+    margin: 0 auto;
+    padding: 35px 0 50px;
+}
+
+.games-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.games-title h1 {
+    color: white;
+    font-size: 34px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.games-title p {
+    color: #ddd;
+    font-size: 16px;
+}
+
+.games-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.game-card {
+    display: flex;
+    align-items: stretch;
+    min-width: 0;
+    min-height: 195px;
+    background: rgba(5, 8, 35, 0.9);
+    border: 1px solid #5425a5;
+    border-radius: 13px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: #a855f7;
+    box-shadow: 0 0 15px rgba(135, 50, 255, 0.45);
+}
+
+.game-card img {
+    width: 45%;
+    min-width: 45%;
+    height: 195px;
+    object-fit: cover;
+}
+
+.game-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+    min-width: 0;
+}
+
+.game-info h2 {
+    color: white;
+    font-size: 17px;
+    margin: 0 0 10px;
+}
+
+.game-info p {
+    color: #ddd;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.game-info a {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: 12px;
+    padding: 9px 13px;
+    background: #6422d5;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+.game-info a:hover {
+    background: #873cff;
+}
+
+@media (max-width: 1200px) {
+    .games-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .games-container {
+        grid-template-columns: 1fr;
+    }
+
+    .popular-games {
+        width: 92%;
+    }
+}
