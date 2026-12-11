@@ -916,3 +916,90 @@ footer{
         font-size: 21px;
     }
 }
+.about-page {
+    width: 90%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 50px 0 70px;
+}
+
+
+.about-table {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 45px;
+    background: rgba(5, 8, 35, 0.92);
+    border: 1px solid rgba(130, 80, 220, 0.6);
+    border-radius: 15px;
+    text-align: center;
+}
+
+
+.about-table h1 {
+    color: #eeeeee;
+    font-size: 36px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+
+.about-subtitle {
+    color: #b58aff;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+
+.about-table h2 {
+    color: #b58aff;
+    font-size: 23px;
+    margin: 30px 0 12px;
+}
+
+
+.about-table p {
+    color: #d0d0dc;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0 auto;
+    max-width: 780px;
+}
+
+
+.about-table h3 {
+    color: #ffffff;
+    font-size: 19px;
+    margin-top: 35px;
+}
+
+
+.about-table .about-footer {
+    color: #b58aff;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+
+@media (max-width: 600px) {
+
+
+    .about-page {
+        width: 94%;
+    }
+
+
+    .about-table {
+        padding: 25px 18px;
+    }
+
+
+    .about-table h1 {
+        font-size: 27px;
+    }
+
+
+    .about-table h2 {
+        font-size: 20px;
+    }
+}
