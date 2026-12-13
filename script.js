@@ -44,3 +44,19 @@ subscribeBtn.addEventListener("click", function() {
     subscribeBtn.style.color = "white";
     subscribeBtn.disabled = true;
 });
+
+const termsPopup = document.getElementById("termsPopup");
+const acceptTerms = document.getElementById("acceptTerms");
+const declineTerms = document.getElementById("declineTerms");
+if (termsPopup) {
+    if (localStorage.getItem("termsAccepted") === "true") {
+        termsPopup.style.display = "none";
+    }
+    acceptTerms.addEventListener("click", function() {
+        localStorage.setItem("termsAccepted", "true");
+        termsPopup.style.display = "none";
+    });
+    declineTerms.addEventListener("click", function() {
+        alert("You must accept the Terms & Conditions to continue.");
+    });
+}
