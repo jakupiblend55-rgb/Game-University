@@ -35,3 +35,12 @@ dots.forEach(dot => {
         showSlide(currentIndex);
     });
 });
+
+const subscribeBtn = document.getElementById("subscribeBtn");
+
+subscribeBtn.addEventListener("click", function() {
+    subscribeBtn.textContent = "Subscribed!";
+    subscribeBtn.style.backgroundColor = "#22c55e";
+    subscribeBtn.style.color = "white";
+    subscribeBtn.disabled = true;
+});

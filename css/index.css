@@ -54,6 +54,13 @@ nav{
     width: 30px;
     padding: 5px;
 }
+.menu a,
+.menu a:visited,
+.menu a:hover,
+.menu a:active {
+    color: white;
+    text-decoration: none;
+}
 .eachMenu{
     background-color:  rgb(3, 3, 95);
     display: flex;
